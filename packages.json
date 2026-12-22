@@ -43760,6 +43760,19 @@
     "description": "A CLI framework inspired by Go-Cobra",
     "license": "MIT",
     "web": "https://github.com/Undeadguy0/Nimbra"
+  },
+  {
+    "name": "tescii_api",
+    "url": "https://github.com/SlibProg/tesciiApi",
+    "method": "git",
+    "tags": [
+      "cli",
+      "command-line",
+      "lib",
+      "ascii-art"
+    ],
+    "description": "A text to ascii art lib",
+    "license": "MIT",
+    "web": "https://github.com/SlibProg/tesciiApi"
   }
-
 ]
